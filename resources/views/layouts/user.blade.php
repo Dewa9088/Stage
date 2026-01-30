@@ -1,0 +1,9 @@
+@role('admin')
+    @include('layouts.partials.admin')
+    @elserole('encadreur')
+    @include('layouts.partials.supapp')
+    @elserole('user')
+    @include('layouts.partials.user')
+    @elserole('stagiaires')
+    @include('layouts.partials.stagiaire')
+@endrole
